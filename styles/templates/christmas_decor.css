@@ -1,0 +1,113 @@
+/* ============================================================
+   Decoración navideña — Home Power PTY
+   Todo cuelga de body.hp-xmas, que solo se agrega en temporada
+   (scripts/christmas_decor.js). Fuera de fecha no hace nada.
+   ============================================================ */
+
+/* ── Guirnalda ───────────────────────────────────────────── */
+.hp-garland {
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 3;
+  overflow: visible;
+  line-height: 0;
+}
+.hp-garland svg { display: block; overflow: visible; }
+
+.hp-garland--header { top: 100%; margin-top: -3px; }
+
+
+.hp-garland__rope {
+  fill: none;
+  stroke: url(#hpRope);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.hp-garland__rope--thin {
+  stroke: rgba(214, 181, 94, 0.45);
+  stroke-width: 1;
+}
+
+.hp-bulb__cap   { fill: #8a6a24; }
+.hp-bulb__glass { fill: var(--bulb); }
+.hp-bulb__halo  { fill: var(--bulb); opacity: 0.22; filter: blur(3px); }
+
+.hp-bulb--gold { --bulb: #f3d27a; }
+.hp-bulb--red  { --bulb: #d9434d; }
+.hp-bulb--warm { --bulb: #fff1cf; }
+
+.hp-bulb {
+  animation: hp-twinkle 2.4s ease-in-out infinite;
+}
+
+@keyframes hp-twinkle {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.45; }
+}
+
+/* ── Adornos colgantes (solo escritorio) ─────────────────── */
+.hp-hanging {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 400ms ease;
+}
+.hp-hanging.is-hidden { opacity: 0; }
+
+.hp-hanging__item {
+  position: absolute;
+  top: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: top center;
+  animation: hp-swing 5s ease-in-out infinite;
+}
+.hp-hanging__string {
+  width: 1px;
+  background: linear-gradient(180deg, rgba(214, 181, 94, 0.2), rgba(214, 181, 94, 0.85));
+}
+.hp-hanging__item svg { filter: drop-shadow(0 6px 12px rgba(214, 181, 94, 0.3)); }
+
+@keyframes hp-swing {
+  0%, 100% { transform: rotate(-3deg); }
+  50%      { transform: rotate(3deg); }
+}
+
+@media (max-width: 1199px) {
+  .hp-hanging { display: none; }
+}
+
+/* ── Nevada ──────────────────────────────────────────────── */
+.hp-snow {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1500; /* sobre el contenido, debajo del header (2000) y del modal */
+}
+
+/* ── Movimiento reducido ─────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .hp-bulb, .hp-hanging__item { animation: none; }
+}
+
+/* Cuando el header se esconde al llegar al footer, la guirnalda y los
+   adornos (que cuelgan por debajo del header) se esconden con él. */
+.luxury-header .hp-garland,
+.luxury-header .hp-hanging { transition: opacity 250ms ease; }
+.luxury-header.header-hidden-at-footer .hp-garland,
+.luxury-header.header-hidden-at-footer .hp-hanging { opacity: 0; }
+
+/* Móvil: el hero empieza pegado al header; se le da aire para que la
+   guirnalda no tape el texto. */
+@media (max-width: 768px) {
+  body.hp-xmas .hero-section { padding-top: 22px; }
+}
