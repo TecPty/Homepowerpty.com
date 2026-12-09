@@ -7,3 +7,5 @@ productos/palomiteras/hp-091/img/*.webp -filter -diff -merge -text
 productos/pizzeras/hp-089/img/*.webp -filter -diff -merge -text
 productos/planchas/hp-087/img/*.webp -filter -diff -merge -text
 productos/wafleras/hp-088/img/*.webp -filter -diff -merge -text
+# Logo navideño (dic 2026) guardado sin LFS
+media/icons/logo/logo_white_premium_navidad.png -filter -diff -merge -text
