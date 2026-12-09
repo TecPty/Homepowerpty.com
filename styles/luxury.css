@@ -185,7 +185,7 @@ header.luxury-header {
 
 /* Logo blanco premium en páginas de producto (mantiene el W dorado) */
 .product-page .logo-container .luxury-logo {
-    content: url('../media/icons/logo/logo_white_premium.png');
+    content: url('../media/icons/logo/logo_white_premium_navidad.png');
     filter: drop-shadow(0 0 12px rgba(214, 181, 94, 0.5));
 }
 
