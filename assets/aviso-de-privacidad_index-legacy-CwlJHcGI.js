@@ -1,1 +1,0 @@
-System.register(["./luxury-legacy-C8Q1ZVew.js","./gold-breeze-legacy-CmaliYfu.js"],function(e,t){return{setters:[function(e){},function(e){}],execute:function(){}}});
