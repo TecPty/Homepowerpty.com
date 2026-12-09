@@ -165,7 +165,7 @@ test('búsqueda del catálogo encuentra por modelo, categoría y sin acentos', a
   await expect.poll(visibleSkus).toEqual(['OC-506']);
 
   await search.fill('freidora');
-  await expect.poll(async () => (await visibleSkus()).sort()).toEqual(['AF3201', 'JD389', 'OC-506']);
+  await expect.poll(async () => (await visibleSkus()).sort()).toEqual(['AF3201', 'JD389', 'Línea Disney', 'OC-506']);
 
   await search.fill('bascula');
   await expect.poll(visibleSkus).toEqual(['HP-023']);

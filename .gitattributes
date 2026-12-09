@@ -9,3 +9,12 @@ productos/planchas/hp-087/img/*.webp -filter -diff -merge -text
 productos/wafleras/hp-088/img/*.webp -filter -diff -merge -text
 # Logo navideño (dic 2026) guardado sin LFS
 media/icons/logo/logo_white_premium_navidad.png -filter -diff -merge -text
+# Productos Disney (dic 2026) guardados sin LFS
+productos/sandwicheras/disney-mickey/img/*.webp -filter -diff -merge -text
+productos/sandwicheras/disney-stitch/img/*.webp -filter -diff -merge -text
+productos/palomiteras/disney-mickey/img/*.webp -filter -diff -merge -text
+productos/tostadoras/disney-mickey/img/*.webp -filter -diff -merge -text
+productos/tostadoras/disney-stitch/img/*.webp -filter -diff -merge -text
+productos/freidoras-de-aire/disney-mickey/img/*.webp -filter -diff -merge -text
+productos/licuadoras/disney-mickey/img/*.webp -filter -diff -merge -text
+productos/licuadoras/disney-toy-story/img/*.webp -filter -diff -merge -text
