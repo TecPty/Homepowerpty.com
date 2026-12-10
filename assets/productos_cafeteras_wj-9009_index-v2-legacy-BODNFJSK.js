@@ -1,1 +1,0 @@
-System.register(["./luxury-legacy-CKV-sSSd.js","./product-v2-legacy-DaQGVYjC.js"],function(e,t){return{setters:[function(e){},function(e){}],execute:function(){}}});
