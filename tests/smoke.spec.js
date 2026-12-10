@@ -195,3 +195,12 @@ test('WhatsApp de ficha de producto incluye el modelo sin etiquetas HTML', async
   expect(text).toContain('OC-506');
   expect(text).not.toMatch(/<[^>]+>/);
 });
+
+// ─── 13. DISNEY EDITION — la categoría muestra los 8 productos de la colección ─
+test('categoría Disney Edition muestra solo la colección Disney', async ({ page }) => {
+  await page.goto('/?cat=disney#catalogo');
+  await expect(page.locator('.filter-item[data-category="disney"]')).toHaveClass(/active/);
+  await expect.poll(() => page.$$eval('.featured-products-grid .product', els =>
+    els.filter(e => e.style.display !== 'none').map(e => e.dataset.collection || '')
+  )).toEqual(Array(8).fill('disney'));
+});
