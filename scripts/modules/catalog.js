@@ -9,7 +9,8 @@ const Catalog = {
                                'rice_cooker', 'oven', 'lonchera',
                                'pressure_cooker', 'caldero', 'teapot',
                                'toaster', 'sandwich_maker', 'juicer', 'food_processor',
-                               'popcorn_maker', 'waffle_maker'],
+                               'popcorn_maker', 'waffle_maker',
+                               'disney'],
       'planchas-ventilacion': ['iron', 'appliance', 'scale'],
       electrico:              ['extension', 'power_strip', 'tv_mount'],
     };
@@ -322,6 +323,7 @@ const Catalog = {
             p.querySelector('.product_name')?.textContent,
             codes,
             CATEGORY_LABELS[p.dataset.category],
+            p.dataset.collection === 'disney' ? CATEGORY_LABELS.disney : '',
             href.split('/')[1],
           ].join(' ')),
           codes: compact(codes),
@@ -338,7 +340,9 @@ const Catalog = {
       products.forEach(p => {
         const catMatch  = cat === 'all'
           ? (!groupCats || groupCats.includes(p.dataset.category))
-          : p.dataset.category === cat;
+          : cat === 'disney'
+            ? p.dataset.collection === 'disney'   // Disney Edition: colección, no categoría
+            : p.dataset.category === cat;
         let   textMatch = true;
         if (q) {
           const data = getSearchData(p);
