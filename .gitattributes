@@ -18,3 +18,5 @@ productos/tostadoras/disney-stitch/img/*.webp -filter -diff -merge -text
 productos/freidoras-de-aire/disney-mickey/img/*.webp -filter -diff -merge -text
 productos/licuadoras/disney-mickey/img/*.webp -filter -diff -merge -text
 productos/licuadoras/disney-toy-story/img/*.webp -filter -diff -merge -text
+# Caja nueva estufa 1010B (dic 2026) guardada sin LFS
+productos/estufas/f-010e-1/img/CAJA_PRINCIPAL_1010B.webp -filter -diff -merge -text
