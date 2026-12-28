@@ -20,3 +20,5 @@ productos/licuadoras/disney-mickey/img/*.webp -filter -diff -merge -text
 productos/licuadoras/disney-toy-story/img/*.webp -filter -diff -merge -text
 # Caja nueva estufa 1010B (dic 2026) guardada sin LFS
 productos/estufas/f-010e-1/img/CAJA_PRINCIPAL_1010B.webp -filter -diff -merge -text
+# Caja nueva tetera JR-A101 (dic 2026) guardada sin LFS
+productos/teteras/jr-a101/img/*JR-A101*.webp -filter -diff -merge -text
