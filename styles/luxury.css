@@ -233,8 +233,8 @@ header.luxury-header {
 .luxury-nav .nav-submenu {
     position: absolute;
     top: 100%;
-    left: -130px;
-    transform: translate(0, 8px);
+    left: 50%;
+    transform: translate(-50%, 8px);
     margin-top: 14px;
     display: flex;
     gap: 28px;
@@ -262,7 +262,7 @@ header.luxury-header {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
-    transform: translate(0, 0);
+    transform: translate(-50%, 0);
 }
 .luxury-nav .nav-submenu__col {
     display: flex;
@@ -270,14 +270,6 @@ header.luxury-header {
     gap: 2px;
     min-width: 150px;
 }
-/* Línea de Cocina: dos columnas para que el panel quepa en pantalla */
-.luxury-nav .nav-submenu__col:first-child {
-    display: grid;
-    grid-template-columns: auto auto;
-    column-gap: 24px;
-    align-content: start;
-}
-.luxury-nav .nav-submenu__col:first-child .nav-submenu__title { grid-column: 1 / -1; }
 .luxury-nav .nav-submenu__title {
     color: var(--color-accent);
     font-size: 0.72rem;

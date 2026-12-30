@@ -9,11 +9,10 @@ const Catalog = {
                                'rice_cooker', 'oven', 'lonchera',
                                'pressure_cooker', 'caldero', 'teapot',
                                'toaster', 'sandwich_maker', 'juicer', 'food_processor',
-                               'popcorn_maker', 'waffle_maker', 'egg_cooker', 'kitchenware',
+                               'popcorn_maker', 'waffle_maker',
                                'disney'],
       'planchas-ventilacion': ['iron', 'appliance', 'scale'],
       electrico:              ['extension', 'power_strip', 'tv_mount'],
-      'audio-hogar':          ['speaker', 'radio', 'furniture'],
     };
 
     const CAT_TO_GROUP = {};
