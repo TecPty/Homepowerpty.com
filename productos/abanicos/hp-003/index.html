@@ -180,6 +180,9 @@
                         <button class="pdp-thumb" onclick="pdpSetImage('./img/CAJA_LATERAL.webp', this)" aria-label="Caja - vista lateral" role="listitem">
                             <img src="./img/CAJA_LATERAL.webp" alt="Caja lateral">
                         </button>
+                        <button class="pdp-thumb" onclick="pdpSetImage('./img/MEDIDAS.webp', this)" aria-label="Medidas del producto" role="listitem">
+                            <img src="./img/MEDIDAS.webp" alt="Medidas">
+                        </button>
                     </div>
                 </div>
 
@@ -309,6 +312,9 @@
                         </div>
                         <div class="pdp-strip-item" onclick="pdpOpenLightboxAt(6)" role="button" tabindex="0" aria-label="Vista 7 - Caja lateral">
                             <img src="./img/CAJA_LATERAL.webp" alt="Vista 7 - Caja lateral" loading="lazy">
+                        </div>
+                        <div class="pdp-strip-item" onclick="pdpOpenLightboxAt(7)" role="button" tabindex="0" aria-label="Vista 8 - Medidas">
+                            <img src="./img/MEDIDAS.webp" alt="Vista 8 - Medidas" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -490,6 +496,7 @@
             './img/LIFESTYLE_SUN.webp',
             './img/CAJA.webp',
             './img/CAJA_LATERAL.webp',
+            './img/MEDIDAS.webp',
         ];
         let currentLightboxSrc = pdpImages[0] || '';
         let pdpLightboxIndex = 0;
