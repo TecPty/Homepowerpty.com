@@ -1,0 +1,1 @@
+System.register(["./luxury-legacy-BewrVF74.js","./header-legacy-ZZ8i-_kx.js","./product-v2-legacy-HSEOde9m.js","./page-legacy-9diwgCNo.js"],function(e,n){return{setters:[function(e){},function(e){},function(e){},function(e){}],execute:function(){}}});
