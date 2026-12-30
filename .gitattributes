@@ -24,3 +24,27 @@ productos/estufas/f-010e-1/img/CAJA_PRINCIPAL_1010B.webp -filter -diff -merge -t
 productos/teteras/jr-a101/img/*JR-A101*.webp -filter -diff -merge -text
 # Medidas de abanicos (dic 2026) guardadas sin LFS
 productos/abanicos/*/img/MEDIDAS.webp -filter -diff -merge -text
+# Productos nuevos (30 dic 2026) guardados sin LFS
+productos/tostadoras/hp-081/img/*.webp -filter -diff -merge -text
+productos/procesador?de?alimento/hp-082/img/*.webp -filter -diff -merge -text
+productos/accesorios/hp-085/img/*.webp -filter -diff -merge -text
+productos/procesador?de?alimento/hp-086/img/*.webp -filter -diff -merge -text
+productos/cocedores-de-huevos/hp-092/img/*.webp -filter -diff -merge -text
+productos/cocedores-de-huevos/hp-093/img/*.webp -filter -diff -merge -text
+productos/procesador?de?alimento/hp-094/img/*.webp -filter -diff -merge -text
+productos/accesorios/hp-095/img/*.webp -filter -diff -merge -text
+productos/accesorios/hp-096/img/*.webp -filter -diff -merge -text
+productos/accesorios/hp-097/img/*.webp -filter -diff -merge -text
+productos/accesorios/forro-freidora-16/img/*.webp -filter -diff -merge -text
+productos/radios/hp-101/img/*.webp -filter -diff -merge -text
+productos/radios/hp-102/img/*.webp -filter -diff -merge -text
+productos/radios/hp-103/img/*.webp -filter -diff -merge -text
+productos/radios/hp-104/img/*.webp -filter -diff -merge -text
+productos/hornitos/hp-112/img/*.webp -filter -diff -merge -text
+productos/bocinas/bocina-triple-parlante/img/*.webp -filter -diff -merge -text
+productos/bocinas/bocina-doble-parlante/img/*.webp -filter -diff -merge -text
+productos/bocinas/bocina-karaoke-8/img/*.webp -filter -diff -merge -text
+productos/bocinas/bocina-luces-8/img/*.webp -filter -diff -merge -text
+productos/mesas-y-sillas/mesa-plegable/img/*.webp -filter -diff -merge -text
+productos/mesas-y-sillas/mesa-plegable-maletin/img/*.webp -filter -diff -merge -text
+productos/mesas-y-sillas/silla-plegable/img/*.webp -filter -diff -merge -text
